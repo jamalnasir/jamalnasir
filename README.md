@@ -17,12 +17,22 @@
 
 <table>
   <tr>
-    <td align="center" width="180"><h2>15+</h2><sub>years in delivery</sub></td>
-    <td align="center" width="180"><h2>150M</h2><sub>monthly visitors reached</sub></td>
-    <td align="center" width="180"><h2>2.5M+</h2><sub>app downloads</sub></td>
-    <td align="center" width="180"><h2>15+</h2><sub>fintech & ERP integrations</sub></td>
+    <td align="center" width="25%"><h3>15+</h3>years in delivery</td>
+    <td align="center" width="25%"><h3>150M</h3>monthly visitors reached</td>
+    <td align="center" width="25%"><h3>2.5M+</h3>app downloads</td>
+    <td align="center" width="25%"><h3>15+</h3>fintech & ERP integrations</td>
   </tr>
 </table>
+
+<sub>
+<a href="#-what-i-do-for-you">What I do</a> &nbsp;·&nbsp;
+<a href="#-proof">Proof</a> &nbsp;·&nbsp;
+<a href="#-products-ive-built">Products</a> &nbsp;·&nbsp;
+<a href="#-desktop-apps">Desktop apps</a> &nbsp;·&nbsp;
+<a href="#-ai-automation-i-can-build">AI automation</a> &nbsp;·&nbsp;
+<a href="#-how-i-work">How I work</a> &nbsp;·&nbsp;
+<a href="#-tech-i-use">Tech</a>
+</sub>
 
 </div>
 
@@ -31,7 +41,7 @@
 - 🏦 **Technical Team Lead** at **Tmam Payment Services Provider**: cards, open banking, KYC and payroll (WPS)
 - 👥 Building **[iHRMS.io](https://ihrms.io)**: multi-tenant HR software for UAE and GCC companies
 - 🤖 Designing **AI and n8n workflows** that remove manual work from finance, HR and support teams
-- 🦀 Building **local-first desktop apps in Rust + Tauri** (see *In the Lab* below)
+- 🦀 Shipping **local-first desktop apps in Rust + Tauri** (see [Desktop Apps](#-desktop-apps))
 - 🧭 Leading teams with **PMP®** planning and AI-assisted delivery
 
 ## 🎯 What I Do For You
@@ -39,27 +49,27 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h4>💳 Fintech & Payments</h4>
+      <h3>💳 Fintech & Payments</h3>
       Card issuance, open banking and payment gateways that work in production.
     </td>
     <td width="50%" valign="top">
-      <h4>⚡ Less Manual Work</h4>
+      <h3>⚡ Less Manual Work</h3>
       AI and n8n automations for email, documents, CRM, reporting and support.
     </td>
   </tr>
   <tr>
-    <td valign="top">
-      <h4>🧱 End-to-End Products</h4>
+    <td width="50%" valign="top">
+      <h3>🧱 End-to-End Products</h3>
       Idea, architecture, code, testing, deployment and support from one owner.
     </td>
-    <td valign="top">
-      <h4>🚀 Faster Delivery</h4>
+    <td width="50%" valign="top">
+      <h3>🚀 Faster Delivery</h3>
       AI-assisted development with strict code review, so speed does not cost quality.
     </td>
   </tr>
   <tr>
-    <td colspan="2" valign="top" align="center">
-      <h4>🧑‍✈️ Technical Leadership</h4>
+    <td colspan="2" align="center" valign="top">
+      <h3>🧑‍✈️ Technical Leadership</h3>
       A hands-on, PMP-certified lead who plans delivery, mentors engineers and removes blockers.
     </td>
   </tr>
@@ -78,15 +88,12 @@
 
 <div align="center">
 
-**Trusted by**<br/>
-<img src="https://img.shields.io/badge/Emaar%20Malls-334155?style=flat-square" alt="Emaar Malls">
-<img src="https://img.shields.io/badge/Multibank%20Group-334155?style=flat-square" alt="Multibank Group">
-<img src="https://img.shields.io/badge/NexsysOne-334155?style=flat-square" alt="NexsysOne">
-<img src="https://img.shields.io/badge/Tmam%20PSP-334155?style=flat-square" alt="Tmam Payment Services Provider">
+<sub><b>TRUSTED BY</b></sub><br/>
+<img src="https://img.shields.io/badge/Emaar%20Malls-334155?style=for-the-badge" alt="Emaar Malls"> <img src="https://img.shields.io/badge/Multibank%20Group-334155?style=for-the-badge" alt="Multibank Group"> <img src="https://img.shields.io/badge/NexsysOne-334155?style=for-the-badge" alt="NexsysOne"> <img src="https://img.shields.io/badge/Tmam%20PSP-334155?style=for-the-badge" alt="Tmam Payment Services Provider">
 
 </div>
 
-## 🏗️ Products I've Built
+## 📦 Products I've Built
 
 | Product | What it is | Stack |
 |---|---|---|
@@ -95,61 +102,55 @@
 | 📊 **The Dubai Mall Statistics Dashboard** | Management reporting | `PHP` `Laravel` `React` `MongoDB` |
 | 🧩 **NexsysOne Vendor Management** | SaaS ERP module with rule-based onboarding | `SaaS` `ERP` |
 | 📈 **Multibank Back Office** | Trading and operations apps | `PHP` `Symfony` `MySQL` |
+| 🛰️ **Orbitra** | CRM and back office for forex and CFD brokers | `CRM` `Web` |
+| 🚚 **Shipmate** | Warehouse management: receiving, picking, packing, shipping and returns | `WMS` `Web` |
 
-## 🦀 In the Lab: Rust Desktop Apps
+## 💻 Desktop Apps
 
-<sub>Native, lightweight and private. Built with <b>Rust + Tauri</b>, local-first, with no server in the loop. You can use your own AI key (OpenAI, Claude, Gemini) or run local models.</sub>
+Native, lightweight and local-first. Your data stays on your machine.
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h4>🎬 ScriptLoom</h4>
-      Turns a script, your clips, or both into finished videos for YouTube, TikTok, LinkedIn, Facebook and Instagram. Choose a style: cinematic, corporate, cartoon and more.<br/><br/>
-      <code>Rust</code> <code>Tauri</code> <code>FFmpeg</code> <code>SQLite</code> <code>whisper-rs</code> <code>Piper TTS</code><br/>
-      <img src="https://img.shields.io/badge/status-in%20development-F59E0B?style=flat-square" alt="In development">
+      <h3>📚 Papyr <img src="https://img.shields.io/badge/live-16A34A?style=flat-square" alt="Live"></h3>
+      An offline research workspace for PhD students. It joins reference management and linked notes: PDF highlights become notes, citations are typed inline, and every paper shows the notes that mention it.<br/><br/>
+      <code>Rust</code> <code>Tauri</code> <code>SQLite</code> <code>Local AI</code> <code>OpenAlex</code> <code>Unpaywall</code>
     </td>
     <td width="50%" valign="top">
-      <h4>🛡️ ShadowTrace <sub>(working name)</sub></h4>
-      A security tool that watches any software from the outside: file, database and network activity, a dependency map, and plain-English AI explanations. It never modifies the app it watches.<br/><br/>
-      <code>Rust</code> <code>Windows-first</code> <code>Local + Cloud AI</code><br/>
-      <img src="https://img.shields.io/badge/status-in%20development-F59E0B?style=flat-square" alt="In development">
-    </td>
-  </tr>
-  <tr>
-    <td valign="top">
-      <h4>💓 PulseLens</h4>
-      Reads heart and breathing rate from a normal webcam, with the user's consent. Everything runs on the device, and the data never leaves it.<br/><br/>
-      <code>Rust</code> <code>Tauri</code> <code>ONNX Runtime</code> <code>Python research</code><br/>
-      <img src="https://img.shields.io/badge/status-research-8B5CF6?style=flat-square" alt="Research">
-    </td>
-    <td valign="top">
-      <h4>🧠 Local AI Agent Builder</h4>
-      Create agents that run system tasks on schedules, file changes or hotkeys. Tasks are defined in simple YAML and run with an optional AI planner.<br/><br/>
-      <code>Rust</code> <code>Tauri</code> <code>SQLite</code> <code>Ollama</code><br/>
-      <img src="https://img.shields.io/badge/status-design-64748B?style=flat-square" alt="Design">
-    </td>
-  </tr>
-  <tr>
-    <td valign="top">
-      <h4>📚 Papyr</h4>
-      An offline research workspace for PhD students. It joins reference management and linked notes: PDF highlights become notes, citations are typed inline, and every paper shows the notes that mention it.<br/><br/>
-      <code>Rust</code> <code>Tauri</code> <code>SQLite</code> <code>Local AI</code> <code>OpenAlex</code> <code>Unpaywall</code><br/>
-      <img src="https://img.shields.io/badge/status-design-64748B?style=flat-square" alt="Design">
-    </td>
-    <td valign="top">
-      <h4>🪙 Solana Desktop Suite <sub>(working name)</sub></h4>
+      <h3>🪙 Solana Desktop Suite <sub>(working name)</sub> <img src="https://img.shields.io/badge/live-16A34A?style=flat-square" alt="Live"></h3>
       One app for Solana users, traders and developers: a transaction firewall, an MEV auditor, a program upgrade watchdog, a time-machine debugger, and a portfolio and tax tracker.<br/><br/>
-      <code>Rust</code> <code>Tauri</code> <code>Solana</code> <code>SQLite</code><br/>
-      <img src="https://img.shields.io/badge/status-design-64748B?style=flat-square" alt="Design">
+      <code>Rust</code> <code>Tauri</code> <code>Solana</code> <code>SQLite</code>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🌳 Grove <img src="https://img.shields.io/badge/live-16A34A?style=flat-square" alt="Live"></h3>
+      A dashboard for managing many git repositories at once.<br/><br/>
+      <code>Windows</code> <code>macOS</code> <code>Linux</code>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🎯 Spindle <img src="https://img.shields.io/badge/live-16A34A?style=flat-square" alt="Live"></h3>
+      Finds and scores B2B leads, then exports them to your CRM.<br/><br/>
+      <code>Windows</code>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🪵 Strata <img src="https://img.shields.io/badge/live-16A34A?style=flat-square" alt="Live"></h3>
+      A log viewer that merges local and remote logs into one stream.<br/><br/>
+      <code>Windows</code> <code>Linux</code>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🪝 HookCatch <img src="https://img.shields.io/badge/live-16A34A?style=flat-square" alt="Live"></h3>
+      Catches, replays and edits webhooks, so you can test integrations on your own machine.<br/><br/>
+      <code>Windows</code> <code>macOS</code> <code>Linux</code>
     </td>
   </tr>
 </table>
 
 ## 🤖 AI Automation I Can Build
 
-<details>
-<summary><b>See 7 ready-to-build solutions ▾</b></summary>
-<br/>
+Seven ready-to-build solutions. Each one replaces a manual task.
 
 | Solution | Result for your business |
 |---|---|
@@ -161,28 +162,24 @@
 | 📣 **Social media automation** | Scheduled posts, AI captions and analytics logging |
 | 📅 **Meeting scheduling** | Bookings made automatically with Google Calendar |
 
-</details>
+## 🔄 How I Work
 
-## ⚙️ How I Work
+<table>
+  <tr>
+    <td align="center" valign="top" width="20%"><h3>🔍</h3><b>1. Understand</b><br/><sub>Clear requirements, scope and success measures</sub></td>
+    <td align="center" valign="top" width="20%"><h3>🗺️</h3><b>2. Plan</b><br/><sub>Architecture, data models and API contracts before coding</sub></td>
+    <td align="center" valign="top" width="20%"><h3>🛠️</h3><b>3. Build</b><br/><sub>Fast delivery with Cursor, Claude and AI coding agents</sub></td>
+    <td align="center" valign="top" width="20%"><h3>✅</h3><b>4. Review</b><br/><sub>Every AI-generated change is checked for security, speed and maintainability</sub></td>
+    <td align="center" valign="top" width="20%"><h3>🚀</h3><b>5. Launch & Support</b><br/><sub>Deployment, monitoring and continuous improvement</sub></td>
+  </tr>
+</table>
 
-<div align="center">
-
-`🔍 Understand` ➜ `🗺️ Plan` ➜ `🛠️ Build` ➜ `✅ Review` ➜ `🚀 Launch & Support`
-
-</div>
-
-1. **Understand:** clear requirements, scope and success measures
-2. **Plan:** architecture, data models and API contracts before coding
-3. **Build:** fast delivery with Cursor, Claude and AI coding agents
-4. **Review:** every AI-generated change is checked for security, speed and maintainability
-5. **Launch and support:** deployment, monitoring and continuous improvement
-
-## 🛠️ Tech I Use
+## 🧰 Tech I Use
 
 <table>
   <tr>
     <td width="190"><b>💻 Languages & Frameworks</b></td>
-    <td><picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=php,laravel,symfony,rails,py,nodejs,js,jquery,react,html,css,rust,tauri&theme=dark"><img alt="php, laravel, symfony, rails, py, nodejs, js, jquery, react, html, css, rust, tauri" src="https://skillicons.dev/icons?i=php,laravel,symfony,rails,py,nodejs,js,jquery,react,html,css,rust,tauri&theme=light"></picture><br/><img src="https://img.shields.io/badge/CodeIgniter-EF4223?style=flat-square&logo=codeigniter&logoColor=white" alt="CodeIgniter"></td>
+    <td><picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=php,laravel,symfony,rails,py,nodejs,js,jquery,react,html,css,rust,tauri&theme=dark"><img alt="php, laravel, symfony, rails, py, nodejs, js, jquery, react, html, css, rust, tauri" src="https://skillicons.dev/icons?i=php,laravel,symfony,rails,py,nodejs,js,jquery,react,html,css,rust,tauri&theme=light"></picture><br/><img src="https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white" alt="Laravel"> <img src="https://img.shields.io/badge/Symfony-000000?style=flat-square&logo=symfony&logoColor=white" alt="Symfony"> <img src="https://img.shields.io/badge/CodeIgniter-EF4223?style=flat-square&logo=codeigniter&logoColor=white" alt="CodeIgniter"> <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"></td>
   </tr>
   <tr>
     <td width="190"><b>🗄️ Data & Messaging</b></td>
@@ -200,6 +197,13 @@
     <td width="190"><b>💳 Payments & Cards</b></td>
     <td><img src="https://img.shields.io/badge/Stripe-635BFF?style=flat-square&logo=stripe&logoColor=white" alt="Stripe"> <img src="https://img.shields.io/badge/Stripe%20Card%20Issuance-635BFF?style=flat-square&logo=stripe&logoColor=white" alt="Stripe Card Issuance"> <img src="https://img.shields.io/badge/PayPal-003087?style=flat-square&logo=paypal&logoColor=white" alt="PayPal"> <img src="https://img.shields.io/badge/Braintree-000000?style=flat-square" alt="Braintree"> <img src="https://img.shields.io/badge/2Checkout-0A3D62?style=flat-square" alt="2Checkout"> <img src="https://img.shields.io/badge/Payfort-00A0DF?style=flat-square" alt="Payfort"> <img src="https://img.shields.io/badge/Infinios-1E40AF?style=flat-square" alt="Infinios"> <img src="https://img.shields.io/badge/i2c-0F766E?style=flat-square" alt="i2c"> <img src="https://img.shields.io/badge/Omnify%20MENA-334155?style=flat-square" alt="Omnify MENA"> <img src="https://img.shields.io/badge/Open%20Banking-0E75B6?style=flat-square" alt="Open Banking"> <img src="https://img.shields.io/badge/JUMIO-0B3D91?style=flat-square" alt="JUMIO"> <img src="https://img.shields.io/badge/KYC%20%2F%20AML-475569?style=flat-square" alt="KYC / AML"></td>
   </tr>
+</table>
+
+<details>
+<summary><b>More: accounting, CRM, trading, delivery and automation tools ▾</b></summary>
+<br/>
+
+<table>
   <tr>
     <td width="190"><b>🧾 Accounting & ERP</b></td>
     <td><img src="https://img.shields.io/badge/QuickBooks-2CA01C?style=flat-square&logo=quickbooks&logoColor=white" alt="QuickBooks"> <img src="https://img.shields.io/badge/Xero-13B5EA?style=flat-square&logo=xero&logoColor=white" alt="Xero"> <img src="https://img.shields.io/badge/Zoho%20Books-E42527?style=flat-square&logo=zoho&logoColor=white" alt="Zoho Books"> <img src="https://img.shields.io/badge/Odoo-714B67?style=flat-square&logo=odoo&logoColor=white" alt="Odoo"> <img src="https://img.shields.io/badge/Tally-1E3A8A?style=flat-square" alt="Tally"> <img src="https://img.shields.io/badge/Railz-111827?style=flat-square" alt="Railz"> <img src="https://img.shields.io/badge/Monite-4F46E5?style=flat-square" alt="Monite"> <img src="https://img.shields.io/badge/PandaDoc-248567?style=flat-square" alt="PandaDoc"></td>
@@ -216,13 +220,11 @@
     <td width="190"><b>🗂️ Delivery & PM</b></td>
     <td><img src="https://img.shields.io/badge/Jira-0052CC?style=flat-square&logo=jira&logoColor=white" alt="Jira"> <img src="https://img.shields.io/badge/Confluence-172B4D?style=flat-square&logo=confluence&logoColor=white" alt="Confluence"> <img src="https://img.shields.io/badge/Monday.com-FF3D57?style=flat-square" alt="Monday.com"> <img src="https://img.shields.io/badge/Redmine-B32024?style=flat-square&logo=redmine&logoColor=white" alt="Redmine"> <img src="https://img.shields.io/badge/ProjectPlace-334155?style=flat-square" alt="ProjectPlace"> <img src="https://img.shields.io/badge/Agile%20%2F%20Scrum-16A34A?style=flat-square" alt="Agile / Scrum"> <img src="https://img.shields.io/badge/PMP%C2%AE-16A34A?style=flat-square" alt="PMP®"></td>
   </tr>
+  <tr>
+    <td width="190"><b>🔧 Automation Tools</b></td>
+    <td><img src="https://img.shields.io/badge/Apify-334155?style=flat-square" alt="Apify"> <img src="https://img.shields.io/badge/Firecrawl-334155?style=flat-square" alt="Firecrawl"> <img src="https://img.shields.io/badge/BrightData-334155?style=flat-square" alt="BrightData"> <img src="https://img.shields.io/badge/SerpAPI-334155?style=flat-square" alt="SerpAPI"> <img src="https://img.shields.io/badge/Tavily-334155?style=flat-square" alt="Tavily"> <img src="https://img.shields.io/badge/DataForSEO-334155?style=flat-square" alt="DataForSEO"> <img src="https://img.shields.io/badge/Apollo-334155?style=flat-square" alt="Apollo"> <img src="https://img.shields.io/badge/Clay-334155?style=flat-square" alt="Clay"> <img src="https://img.shields.io/badge/Instantly-334155?style=flat-square" alt="Instantly"> <img src="https://img.shields.io/badge/Lemlist-334155?style=flat-square" alt="Lemlist"> <img src="https://img.shields.io/badge/Hunter.io-334155?style=flat-square" alt="Hunter.io"> <img src="https://img.shields.io/badge/Nanonets-334155?style=flat-square" alt="Nanonets"> <img src="https://img.shields.io/badge/Mindee-334155?style=flat-square" alt="Mindee"> <img src="https://img.shields.io/badge/Adobe%20PDF%20Services-334155?style=flat-square" alt="Adobe PDF Services"> <img src="https://img.shields.io/badge/Typeform-334155?style=flat-square" alt="Typeform"> <img src="https://img.shields.io/badge/Google%20Places%20API-334155?style=flat-square" alt="Google Places API"> <img src="https://img.shields.io/badge/Buffer-334155?style=flat-square" alt="Buffer"> <img src="https://img.shields.io/badge/Publer-334155?style=flat-square" alt="Publer"> <img src="https://img.shields.io/badge/Taplio-334155?style=flat-square" alt="Taplio"></td>
+  </tr>
 </table>
-
-<details>
-<summary><b>More automation tools I work with ▾</b></summary>
-<br/>
-
-<img src="https://img.shields.io/badge/Apify-334155?style=flat-square" alt="Apify"> <img src="https://img.shields.io/badge/Firecrawl-334155?style=flat-square" alt="Firecrawl"> <img src="https://img.shields.io/badge/BrightData-334155?style=flat-square" alt="BrightData"> <img src="https://img.shields.io/badge/SerpAPI-334155?style=flat-square" alt="SerpAPI"> <img src="https://img.shields.io/badge/Tavily-334155?style=flat-square" alt="Tavily"> <img src="https://img.shields.io/badge/DataForSEO-334155?style=flat-square" alt="DataForSEO"> <img src="https://img.shields.io/badge/Apollo-334155?style=flat-square" alt="Apollo"> <img src="https://img.shields.io/badge/Clay-334155?style=flat-square" alt="Clay"> <img src="https://img.shields.io/badge/Instantly-334155?style=flat-square" alt="Instantly"> <img src="https://img.shields.io/badge/Lemlist-334155?style=flat-square" alt="Lemlist"> <img src="https://img.shields.io/badge/Hunter.io-334155?style=flat-square" alt="Hunter.io"> <img src="https://img.shields.io/badge/Nanonets-334155?style=flat-square" alt="Nanonets"> <img src="https://img.shields.io/badge/Mindee-334155?style=flat-square" alt="Mindee"> <img src="https://img.shields.io/badge/Adobe%20PDF%20Services-334155?style=flat-square" alt="Adobe PDF Services"> <img src="https://img.shields.io/badge/Typeform-334155?style=flat-square" alt="Typeform"> <img src="https://img.shields.io/badge/Google%20Places%20API-334155?style=flat-square" alt="Google Places API"> <img src="https://img.shields.io/badge/Buffer-334155?style=flat-square" alt="Buffer"> <img src="https://img.shields.io/badge/Publer-334155?style=flat-square" alt="Publer"> <img src="https://img.shields.io/badge/Taplio-334155?style=flat-square" alt="Taplio">
 
 </details>
 
@@ -238,6 +240,8 @@
     <img height="165" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jamalnasir&layout=compact&hide_border=true&bg_color=FFFFFF&title_color=0369A1&text_color=334155">
   </picture>
 </p>
+
+<br/>
 
 <div align="center">
 
